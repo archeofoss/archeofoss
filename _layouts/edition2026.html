@@ -1,37 +1,16 @@
 ---
 layout: default
 ---
-<!-- Copertina dell'edizione 2026: come editionhome.html, ma al posto dell'immagine del capitello c'è l'animazione
-     delle linee stratigrafiche e in alto i loghi UniBo / DiSCi e «20th EDITION». File in 2026/assets/. -->
-<link rel="stylesheet" href="{{ "2026/assets/edition2026.css" | relative_url }}">
-<section class="site-blocks-cover overflow-hidden bg-light af26-cover">
-        <svg id="af26-anim" class="af26-anim" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-          <!-- grande «20th» chiaro dietro le linee (le linee, disegnate dopo, gli passano sopra) -->
-          <text class="watermark" x="1331" y="945" font-size="340" letter-spacing="-25">20</text>
-          <text class="watermark" x="1756" y="802" font-size="116">th</text>
-        </svg>
-        <div class="container af26-logos">
-          <img src="{{ "2026/assets/unibo-disci.png" | relative_url }}" alt="Alma Mater Studiorum Università di Bologna · Department of History and Cultures">
-          <img src="{{ "2026/assets/capitello-20th.svg" | relative_url }}" alt="20th edition">
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="align-self-end text-center col-md-6 offset-md-3">
-              <div class="intro-text">
-                <h1>Archeo<span class="text-primary">.</span>FOSS</h1>
-                <h1>{{page.ednumber}} <span class="text-primary">|</span> {{page.edyear}}</h1>
-                <p class="mb-4">
-                  Open software, hardware, processes, data and formats
-                  <span class="d-block">in archaeological research</span></p>
-                <!-- al posto dell'immagine archeofoss-2.svg: spazio della stessa misura, dove passa l'animazione -->
-                <div class="af26-spacer" aria-hidden="true"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-</section> 
-
-<script src="{{ "2026/assets/edition2026.js" | relative_url }}" defer></script>
+<!-- Copertina dell'edizione 2026: lo schermo del convegno (2026/2026screen.html, un solo file con font, mappe e foto dentro)
+     a tutta larghezza in 16:9, sotto la barra del menu: copertina animata, panel, temi, «What's next?» (ora di Bologna),
+     20 anni di ArcheoFOSS, mappa dei contributori, comitato organizzatore (sul sito senza orologio e senza «What's next?»). Prima qui c'erano edition2026.css/.js. -->
+<style>
+.af26-live{height:100vh;height:100svh;box-sizing:border-box;padding-top:100px;display:flex;flex-direction:column;background:#fff}   /* tutto in una schermata */
+.af26-live iframe{display:block;flex:1;min-height:0;width:100%;border:0;background:#fff}
+</style>
+<section class="af26-live">
+  <iframe id="af26-frame" src="{{ "2026/2026screen.html" | relative_url }}" title="ArcheoFOSS 2026: conference screen" allow="fullscreen" allowfullscreen loading="eager"></iframe>
+</section>
 
 <section class="site-section" id="about-section">
   <div class="container">
