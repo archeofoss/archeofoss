@@ -23,5 +23,5 @@ layout: article-slim
 - Michael **Loy** (Department of Classics and Ancient History, Durham University)
 - Sofia **Pescarin** (Institute of Heritage Science of the National Research Council of Italy)
 - Silvio **Peroni** (Department of Classical Philology and Italian Studies, Alma Mater Studiorum University of Bologna)
-- Valentina **Presutti** (Department of Modern Languages, Literatures, and Cultures, Alma Mater Studiorum University of Bologna)
+- Valentina **Presutti** (Department of Computer Science and Engineering, Alma Mater Studiorum University of Bologna)
 - Roberto **Taglioretti** (LabDig 3A Academy)
